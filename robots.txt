@@ -1,3 +1,11 @@
 User-Agent: *
-Disallow: /
+Allow: /
+Disallow: /carrinho
+Disallow: /entrar
+Disallow: /conta
+Disallow: /auth
+Disallow: /pedido
+Disallow: /api
+Disallow: /busca
 
+Sitemap: https://p3dr-dev.github.io/fontepet-site/sitemap.xml
