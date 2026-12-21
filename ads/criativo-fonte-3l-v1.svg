@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- Criativo v1 — Fonte 3L. Para ATIVAR: trocar o retângulo FOTO pelo pack
+       autorizado do modelo exato. Substitua o <g id="foto-slot"> por:
+       <image href="/produtos/fonte-filtro-3l/01-hero.jpg" x="90" y="470" width="900" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#fotoClip)"/>
+       NUNCA publicar com foto genérica ou de outro modelo. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1f4d"/>
+      <stop offset="0.6" stop-color="#1e2b85"/>
+      <stop offset="1" stop-color="#2746e3"/>
+    </linearGradient>
+    <clipPath id="fotoClip">
+      <rect x="90" y="470" width="900" height="380" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+
+  <!-- Marca -->
+  <text x="90" y="110" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="1">FontePet</text>
+
+  <!-- Pill -->
+  <rect x="90" y="150" width="560" height="52" rx="26" fill="#ffffff" opacity="0.12"/>
+  <text x="118" y="185" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" fill="#dce7fd">Cuidado preventivo que cabe na rotina</text>
+
+  <!-- Headline (copy do H1 do site, validada) -->
+  <text x="90" y="300" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Seu pet bebendo</text>
+  <text x="90" y="385" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" fill="#ffffff">mais água, todo dia.</text>
+
+  <!-- Bullets (fatos do catálogo, zero invenção) -->
+  <text x="90" y="445" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#dce7fd">✓ Filtragem em 3 camadas  •  ✓ Silenciosa (&lt;30dB)  •  ✓ 3L: até 5 dias de água fresca</text>
+
+  <!-- Slot da foto (placeholder honesto — NÃO é a foto do produto) -->
+  <g id="foto-slot">
+    <rect x="90" y="470" width="900" height="380" rx="24" fill="#ffffff" opacity="0.10"/>
+    <rect x="90" y="470" width="900" height="380" rx="24" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="18 14" opacity="0.6"/>
+    <text x="540" y="645" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#ffffff" opacity="0.85">FOTO DO PRODUTO AQUI</text>
+    <text x="540" y="695" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#dce7fd" opacity="0.8">pack autorizado do modelo exato — sem genérica</text>
+  </g>
+
+  <!-- Preço -->
+  <text x="90" y="945" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#dce7fd" text-decoration="line-through">R$ 329</text>
+  <text x="90" y="1010" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" fill="#ffffff">R$ 279</text>
+  <text x="380" y="1005" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#dce7fd">ou 3x de R$ 93 sem juros</text>
+
+  <!-- CTA -->
+  <rect x="660" y="920" width="330" height="96" rx="16" fill="#f98a07"/>
+  <text x="825" y="980" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" fill="#0c1f4d">QUERO A MINHA</text>
+
+  <!-- Trust (só promessas reais) -->
+  <text x="90" y="1055" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#dce7fd">Garantia de 30 dias  •  Envio em 24h  •  Frete grátis acima de R$ 199</text>
+</svg>

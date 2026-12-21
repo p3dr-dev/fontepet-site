@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[47257,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"ClientPageRoot"]
+3:I[55473,["/fontepet-site/_next/static/chunks/2llkahisvd2dq.js","/fontepet-site/_next/static/chunks/2l9-sc0_iopy9.js","/fontepet-site/_next/static/chunks/2eupsz-v2yf0i.js"],"default"]
+6:I[97367,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+b:I[97367,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+c:I[97367,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+d:I[27201,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+f:I[39756,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"default"]
+10:I[37457,["/fontepet-site/_next/static/chunks/3fntmmi971322.js"],"default"]
+a:X
+12:X
+12:C
+0:{"buildId":"i6WxNipQy5SSf3-8XDxLC","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/fontepet-site/_next/static/chunks/2eupsz-v2yf0i.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lb",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0c1f4d"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"FontePet — Hidratação e alimentação inteligente para seu pet"}],["$","meta","1",{"name":"description","content":"Fontes de água filtrada, comedouros automáticos e refis de filtro para a saúde do seu pet. Envio em 24h e garantia de 30 dias."}],["$","meta","2",{"property":"og:title","content":"FontePet — Hidratação e alimentação inteligente para seu pet"}],["$","meta","3",{"property":"og:description","content":"Fontes de água filtrada, comedouros automáticos e refis de filtro para a saúde do seu pet. Envio em 24h e garantia de 30 dias."}],["$","meta","4",{"property":"og:image","content":"https://p3dr-dev.github.io/fontepet-site/opengraph-image?e2220cdb1b29e376"}],["$","meta","5",{"property":"og:image:type","content":"image/png"}],["$","meta","6",{"property":"og:image:width","content":"1200"}],["$","meta","7",{"property":"og:image:height","content":"630"}],["$","meta","8",{"property":"og:image:alt","content":"FontePet — Hidratação e alimentação inteligente para seu pet"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"FontePet — Hidratação e alimentação inteligente para seu pet"}],["$","meta","11",{"name":"twitter:description","content":"Fontes de água filtrada, comedouros automáticos e refis de filtro para a saúde do seu pet. Envio em 24h e garantia de 30 dias."}],["$","meta","12",{"name":"twitter:image","content":"https://p3dr-dev.github.io/fontepet-site/opengraph-image?e2220cdb1b29e376"}],["$","meta","13",{"name":"twitter:image:alt","content":"FontePet — Hidratação e alimentação inteligente para seu pet"}],["$","meta","14",{"name":"twitter:image:type","content":"image/png"}],["$","meta","15",{"name":"twitter:image:width","content":"1200"}],["$","meta","16",{"name":"twitter:image:height","content":"630"}],["$","link","17",{"rel":"icon","href":"/fontepet-site/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/fontepet-site/icon.svg?icon.05xbac5ol11-f.svg","sizes":"any","type":"image/svg+xml"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon?38a3ba16b718aa28","type":"image/png","sizes":"180x180"}],["$","$Ld","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@e","staleTime":"$a","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"isPartial":"$@11","staleTime":"$a","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+4:{}
+5:"$0:data:0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
+14:true
+a:300
+a:C
+13:0
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"
