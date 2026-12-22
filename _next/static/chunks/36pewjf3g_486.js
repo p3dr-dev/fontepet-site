@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,18566,(t,e,s)=>{e.exports=t.r(76562)},31338,t=>{"use strict";t.i(47167),"https://p3dr-dev.github.io/fontepet-site".replace(/\/+$/,""),t.s(["assetUrl",0,t=>t.startsWith("/")?`/fontepet-site${t}`:t])}]);
